@@ -56,7 +56,8 @@ Assume that basis has length n and m is length of `basisElements` attribute. The
 | NilRadical() | Return nilradical of `self` as a LieAlgebra object. |
 | LeviDecomposition() | Perform Levi decomposition of `self` and return 2-tuple of LieAlgebras - its solvable radical and Levi (semisimple) subalgebra. |
 
-** Examples **
+**Examples**
+
 Continuing from the LieAlgebra `L` object from previous example:
 ```python
 >>> L.NilRadical()
@@ -82,7 +83,8 @@ One can create an universal enveloping algebra out of the given LieAlgebra objec
 | OrderedForm(x) | Argument `x` is an object of class `sympy.expr`, a linear combination of noncommutative monomials consisting of symbols belonging to `L.basisElements`. The method returns an equivalent expression in the canonical ordered form. |
 | basisElements(d) | Returns a set of canonically ordered elements of basis of the UEA of given degree `d`. |
 
-** Examples **
+**Examples**
+
 ```python
 >>> UL = UEA(L)
 >>> UL.OrderedForm(x[5]*x[4]*x[4])
