@@ -86,6 +86,7 @@ One can create an universal enveloping algebra out of the given LieAlgebra objec
 **Examples**
 
 ```python
+from UEA import *
 >>> UL = UEA(L)
 >>> UL.OrderedForm(x[5]*x[4]*x[4])
 2*x_4**2 + x_4**2*x_5
