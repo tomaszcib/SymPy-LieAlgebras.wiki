@@ -4,7 +4,7 @@ The package consists of the following files:
 * **LieAlgebra.py** - definition of LieAlgebra class, an elementary class for defining arbitrary finite-dimensional Lie algebras and performing calculations in them.
 * **UEA.py** - definition of UEA class, allowing calculations in universal enveloping algebras of Lie algebras.
 * **utils.py** - miscellaneous technical functions.
-* **tests.py** - testing script for attached examples.
+* **tests.py** - testing script for attached examples. Run it with `python tests.py` command from the command line. Outputs basic information of the example algebras - their dimensions, dimensions of solvable radical, nilradical, length of lower central series and derived series.
 * **examples/** - directory containing nine example Lie algebras.
 
 ## LieAlgebra class
