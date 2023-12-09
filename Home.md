@@ -52,6 +52,9 @@ Assume that basis has length n and m is length of `basisElements` attribute. The
 | LowerCentralSeries() | Return a list of LieAlgebra objects - lower central series of `self`. |
 | DerivedSeries() | Return a list of LieAlgebra objects - derived series of `self`. |
 | isAbelian() | Return `True` if the algebra is abelian, `False` otherwise. |
+| isSolvable() | Return `True` if the algebra is solvable, `False` otherwise. |
+| isNilpotent() |  Return `True` if the algebra is nilpotent, `False` otherwise. |
+| isSemisimple() | Return `True` if the algebra is semisimple, `False` otherwise. |
 | SolvableRadical() | Return solvable radical of `self` as a LieAlgebra object.|
 | NilRadical() | Return nilradical of `self` as a LieAlgebra object. |
 | LeviDecomposition() | Perform Levi decomposition of `self` and return 2-tuple of LieAlgebras - its solvable radical and Levi (semisimple) subalgebra. |
